@@ -5,8 +5,106 @@
 
 body {
   margin: 0;
+  padding: 0;
   font-family: Arial, sans-serif;
   font-size: 1rem;
+}
+
+/* HEADER STYLES */
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 0.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 3rem;
+  margin-right: 1rem;
+}
+
+/* HERO STYLES */
+#hero {
+  height: 20rem;
+  padding: 2rem;
+  background-color: rgb(177, 28, 28);
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#hero-img {
+  height: 16rem;
+  width: 24rem;
+  background-color: orange;
+}
+
+/* ABOUT STYLES */ 
+#about {
+  height: 20rem;
+  padding: 2rem;
+  background-color: gray;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.about-img {
+  width: 30rem;
+  background-color: orange;
+}
+
+.about-drone-img {
+  height: 16rem;
+  width: 20rem;
+  background-color: orange;
+}
+
+/* GALLERY STYLES */
+#gallery {
+  padding: 2rem;
+  background-color: rgb(169, 136, 136);
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.card {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: #fff;
+}
+
+/* PRICE LIST (TABLE) STYLES */
+#price-list {
+  background-color: violet;
+  padding: 2rem;
+}
+
+/* FOOTER STYLES */
+footer {
+  background-color: #333;
+  color: #fff;
+  padding: 2rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 /* TO DO:
