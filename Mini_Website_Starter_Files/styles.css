@@ -1,6 +1,8 @@
 * {
   box-sizing: border-box;
-  outline: 2px solid red;
+/* FOR DUBUGGING PURPOSES  
+  outline: 2px solid red; 
+*/
 }
 
 body {
@@ -47,29 +49,39 @@ header {
 }
 
 #hero-img {
-  height: 16rem;
-  width: 24rem;
   background-color: orange;
+  object-fit: contain;
 }
 
 /* ABOUT STYLES */ 
 #about {
-  height: 20rem;
-  padding: 2rem;
+  padding: 0 2rem;
   background-color: gray;
+}
+
+.feature-strip {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  background-color: #ffffff;
+  padding: 28px 60px;
 }
 
-.about-img {
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 1rem;
+}
+
+.about-text {
   width: 30rem;
-  background-color: orange;
 }
 
 .about-drone-img {
-  height: 16rem;
-  width: 20rem;
+  height: 20rem;
+  width: 26rem;
   background-color: orange;
 }
 
@@ -85,6 +97,14 @@ header {
   gap: 1rem;
 }
 
+.card img {
+  display: block;
+  width: 100%;
+  height: 16rem;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
 .card {
   padding: 1rem;
   border-radius: 0.5rem;
@@ -97,15 +117,43 @@ header {
   padding: 2rem;
 }
 
+#price-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#price-list th,
+#price-list td {
+  border: 1px solid #333;
+  padding: 0.75rem;
+  text-align: left;
+}
+
 /* FOOTER STYLES */
 footer {
   background-color: #333;
   color: #fff;
   padding: 2rem 4rem;
+}
+
+.footer-text {
+  font-size: 0.8rem;
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: flex-start;
+  gap: 2rem;
 }
+
+.contact-info ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  font-size: 0.8rem;
+}
+
 
 /* TO DO:
    1. header: display flex, space between the logo and the nav
