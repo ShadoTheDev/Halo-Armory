@@ -12,9 +12,10 @@ body {
 
 /* HEADER STYLES */
 header {
-  background-color: #333;
-  color: #fff;
-  padding: 0.25rem;
+  background-color: #ffffff;
+  color: #0b1320;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0.25rem 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -28,6 +29,31 @@ header {
 .logo {
   height: 3rem;
   margin-right: 1rem;
+}
+
+/* NAV STYLES */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+/* Used Gemini to help write the transition */
+nav a {
+  color: #0b1320;
+  background-color: transparent;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.65rem 1.2rem;
+  border-radius: 6px;
+  transform: scale(1.3);
+  transition: color 0.3s ease, background-color 0.3s ease, transform 0.2s ease, text-shadow 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+  background-color: #ff5e1a;
+  text-shadow: 0 0 12px black;
 }
 
 /* HERO STYLES */
