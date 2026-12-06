@@ -115,7 +115,7 @@ nav a:hover {
 /* ABOUT STYLES */
 #about {
   padding: 3.5rem 4rem;
-  background: linear-gradient(135deg, #dbeafe, #ffffff); /*Changed to two-color blue-to-white blend */*/
+  background: linear-gradient(135deg, #dbeafe, #ffffff); /*Changed to two-color blue-to-white blend */
   color: #1e293b;
   display: flex;
   justify-content: space-between;
@@ -305,9 +305,95 @@ nav a:hover {
 }
 
 /* PRICE LIST (TABLE) STYLES */
+/* Gemini helped with this part: styled dark fleet overview table and header */
 #price-list {
-  background-color: violet;
-  padding: 2rem;
+  padding: 4rem;
+  background-color: #07131f;
+  color: #f8fafc;
+}
+
+.price-list-eyebrow {
+  margin: 0 0 0.5rem;
+  color: #ea580c;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+#price-list h2 {
+  margin: 0 0 2rem;
+  color: #ffffff;
+  font-size: clamp(1.5rem, 2.4vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+#price-list table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #0b1926;
+  border: 1px solid #1e293b;
+}
+
+#price-list th {
+  padding: 1.1rem 1.5rem;
+  background-color: #162b3d;
+  color: #e2e8f0;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+  border-bottom: 1px solid #243b50;
+}
+
+#price-list td {
+  padding: 1.25rem 1.5rem;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  border-bottom: 1px solid #172838;
+  /* Gemini helped with this part: allowed long cell text to wrap on narrow screens */
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+#price-list td:first-child {
+  color: #ffffff;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+#price-list tr:last-child td {
+  border-bottom: none;
+}
+
+#price-list tr:hover td {
+  background-color: #102233;
+}
+
+/* Gemini helped with this part: added .price-list-note class alongside;
+last-child for safer targeting; styledthe reference caption beneath the table*/
+.price-list-note,
+#price-list p:last-child {
+  margin: 1rem 0 0;
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 900px) {
+  #price-list {
+    padding: 2.5rem 1.5rem;
+  }
+
+  /* Gemini helped with this part: tightened horizontal cell padding for smaller screens */
+  #price-list th,
+  #price-list td {
+    padding: 0.9rem 0.75rem;
+    font-size: 0.82rem;
+  }
 }
 
 /* FOOTER STYLES */
