@@ -24,102 +24,86 @@
     </nav>
   </header>
 
+<!--Removed the two manual <br> tags inside the paragraph so the text wraps naturally 
+instead of breaking awkwardly after "unmanned aircraft". -->
+
   <main>
     <section id="hero">
       <div class="hero-text">
         <h2>Aerial capability. <br> Made more accessible.</h2>
-        <p>HALO AERIAL develops practical unmanned aircraft
-            <br> concepts for observation, inspection, mapping and
-            <br> training.
-        </p>
-        <a href="#lineup" class="lineup-btn">VIEW THE LINEUP &#8599;</a>
-
+        <p>HALO AERIAL develops practical unmanned aircraft concepts for observation, inspection, mapping and training. </p>
       </div>
 
       <div id="hero-img">
-        <img src="src/images/scout-s0-drone.png" alt="Scout S0 Drone"> 
+        <img src="src/images/scout1.png" alt="HALO Armory Hero Image">
       </div>
     </section>
 
     <section id="about">
+      <div class="about-img">
+        <h2>WHO WE ARE</h2>
+        <p>HALO AERIAL is a defense technology company focused on the development of unmanned aerial systems for military and security operations. We build platforms designed to operate in demanding environments where visibility, speed, mobility, and reliable information matter.</p>
+        <p>Our work is centered on one objective: delivering practical aerial capabilities that support modern warfare operational requirements. We do not build technology for appearances. We build systems intended to perform specific tasks in the field.</p>
 
-      <section class="feature-strip">
-        <div class="feature-item">
-          <span class="feature-num">01</span>
-          <span class="feature-title">PRACTICAL DESIGN</span>
-        </div>
-        <div class="feature-item">
-          <span class="feature-num">02</span>
-          <span class="feature-title">SERVICEABLE SYSTEMS</span>
-        </div>
-        <div class="feature-item">
-          <span class="feature-num">03</span>
-          <span class="feature-title">PILOT-FOCUSED</span>
-        </div>
-        <div class="feature-item">
-          <span class="feature-num">04</span>
-          <span class="feature-title">RESPONSIBLE USE</span>
-        </div>
-      </section>
+        <h2>WHAT WE DO</h2>
+        <p>We develop and supply unmanned aerial platforms for reconnaissance, surveillance, communications, mapping, and for heavy assault operations. Our systems give operators access to aerial perspectives, help monitor changing environments, support mission coordination, and provide aerial fire support where ground access is limited. Every platform serves a defined operational purpose. Performance, reliability, and deployment requirements guide our engineering decisions.</p>
 
-      <section class="about-content">
-        <div class="about-text">
-          <p>ABOUT HALO AERIAL</p>
-          <h2>Technology with a <br> practical purpose.</h2>
-          <p>HALO AERIAL is a <strong>fictional aerospace</strong> brand focused on
-            accessible and serviceable unmanned aircraft. Its concepts are
-            presented for practical civilian applications, including aerial
-            observation, infrastructure inspection, mapping and operator
-            training. <br> <br>
+        <h2>DEFENSE AND COMBAT APPLICATIONS</h2>
+        <p>Modern military operations demand accurate information, cheap but reliable aerial combat support and dependable equipment. HALO AERIAL develops systems intended to support those demands. Our platforms contribute to:</p>
+        <ul>
+          <li><strong>Reconnaissance:</strong> Gathering aerial information to improve situational awareness.</li>
+          <li><strong>Surveillance:</strong> Monitoring areas (and its people) and observing changes over time. Discerning the opposition targets from other civilians.</li>
+          <li><strong>Cheap but reliable aerial combat support:</strong> Mass manufacturing of cheap but very effective FPV drones that can locate and eradicate its targets within a matter of seconds. Performance and field tested in both the Russia-Ukraine war and the current US-Iran war.</li>
+        </ul>
+      </div>
 
-            The brand's visual identity combines deep navy, signal orange
-            and cool off-white. Each product concept is presented with a
-            clear role, a straightforward design language and an emphasis
-            on <em>responsible operation</em>.
-          </p>
-        </div>
-
-        <div>
-          <img src="src/images/scout-s0-2-drone.png" alt="Scout S0 Drone" class="about-drone-img">
-        </div>
-      </section>
-
-    </section>
+      <img src="src/images/scout3.png" alt="Scout UAV Platform" class="about-drone-img">
+    </section>>
 
     <section id="gallery">
-      <p id="lineup">THE PRODUCT LINEUP</p>
-      <h2>Explore the HALO fleet.</h2>
-      <p>Three platforms. Three distinct roles.</p>
+  <!-- Gemini helped with this part: added gallery header wrapper and eyebrow label -->
+  <div class="gallery-header">
+    <p class="gallery-eyebrow">THE PRODUCT LINEUP</p>
+    <h2>Explore the HALO fleet.</h2>
+    <p>Three platforms. Three distinct roles.</p>
+  </div>
 
-      <div class="card-container">
-        <div class="card">
-          <img src="src/images/scout-s0-3-drone.png" alt="Scout S4 Drone">
-          <h3>Scout S4</h3>
-          <i>Rapid-Deploy Reconnaissance Quadcopter</i>
-            <ul>
-              <li>A compact aerial observation platform for quick field visibility.</li>
-            </ul>
-        </div>
+  <div class="card-container">
+    <div class="card">
+      <img src="src/images/scout1.png" alt="SCOUT S0 Drone">
+      <p class="card-tag">01 / OBSERVE</p>
+      <h3>SCOUT S0</h3>
+      <p class="card-role">Rapid-Deploy Reconnaissance Quadcopter</p>
+      <!-- Gemini helped with this part: placed specs on a separate line and kept endurance paired -->
+      <p class="card-desc">
+        Compact folding quadcopter launched from a backpack for rapid squad and rescue scouting around structures, treelines, and junctions.
+        <span class="card-specs"><strong>35 min&nbsp;endurance · 8 km&nbsp;range · 1.2&nbsp;kg</strong></span>
+      </p>
+    </div>
 
-        <div class="card">
-          <img src="src/images/ranger-r3-drone.png" alt="Ranger R3 Drone">
-          <h3>Ranger R3</h3>
-          <i>Long-Endurance Fixed-Wing Patrol Drone</i>
-          <ul>
-            <li>A fixed-wing concept for broader-area observation and mapping.</li>
-          </ul>
-        </div>
+    <div class="card">
+      <img src="src/images/ranger1.png" alt="RANGER R3 Drone">
+      <p class="card-tag">02 / PATROL</p>
+      <h3>RANGER R3</h3>
+      <p class="card-role">Long-Endurance Fixed-Wing Patrol Drone</p>
+      <p class="card-desc">
+        Fixed-wing patrol aircraft built for wide-area route surveillance, border/coastal monitoring, and mapping without a runway.
+        <span class="card-specs"><strong>4 hr&nbsp;endurance · 80 km&nbsp;range · 6.5&nbsp;kg</strong></span>
+      </p>
+    </div>
 
-        <div class="card">
-          <img src="src/images/nightwatch-n1-drone.png" alt="Nightwatch N1 Drone">
-          <h3>Nightwatch N1</h3>
-          <i>Nighttime Thermal Reconnaissance Drone</i>
-          <ul>
-            <li>A thermal-imaging concept for low-light observation and search support.</li>
-          </ul>
-        </div>
-      </div>
-    </section>
+    <div class="card">
+      <img src="src/images/nightwatch1.png" alt="NIGHTW4TCH N4 Drone">
+      <p class="card-tag">03 / NIGHT OPS</p>
+      <h3>NIGHTW4TCH N4</h3>
+      <p class="card-role">Nighttime Thermal Reconnaissance Drone</p>
+      <p class="card-desc">
+        Low-visibility thermal and low-light quadcopter designed to spot heat signatures through darkness, smoke, and fog.
+        <span class="card-specs"><strong>90 min&nbsp;endurance · 25 km&nbsp;range · 3.8&nbsp;kg</strong></span>
+      </p>
+    </div>
+  </div>
+</section>
 
     <section id="price-list">
       <h2>A quick fleet overview.</h2>
