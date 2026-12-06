@@ -114,15 +114,15 @@ nav a:hover {
 
 /* ABOUT STYLES */
 #about {
-  padding: 3.5rem 4rem;
-  background: linear-gradient(135deg, #dbeafe, #ffffff); /*Changed to two-color blue-to-white blend */*/
-  color: #1e293b;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 3rem;
-  overflow: hidden;
+    padding: 3.5rem 4rem;
+    background: linear-gradient(135deg, #dbeafe, #ffffff); /*Changed to two-color blue-to-white blend */
+    color: #1e293b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+    overflow: hidden;
 }
 
 .about-img {
