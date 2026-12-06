@@ -3,80 +3,180 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="src/images/favicon.png" type="image/png">
+
   <title>HALO</title>
   <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
   <header>
-    <h1 class="logo">HALO</h1>
+    <div class="logo-container">
+      <img src="src/images/halo-armory-logo.jpg" alt="HALO Logo" class="logo">
+      <h1 class="logo-name">HALO</h1>
+    </div>
 
-    <nav class="header-container">
+    <nav>
       <a href="#about">About</a>
       <a href="#gallery">Gallery</a>
-      <a href="#schedule">Schedule</a>
+      <a href="#price-list">Price List</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <!--
-    Group # 5:
-    Section: DIT 2-2
-    Theme: Military Expo
-    Members and roles:
-      - Project Lead: Morgan Ethan Jacob R.
-      - HTML Builder: Marcaida, Melissa D.
-      - CSS Stylist: Castor, Jomary Andrew M.
-      - Layout Engineer: Bapilar, Miguel C.
-      - Content & QA: Betito Joseph Carlo B.
-  -->
-  <section id="group-info">
-    <div class="about-us-container">
-      <p>Group #5</p>
-      <p>DIT 2-2</p>
-      <p>Military Theme</p>
-    </div>
-    
-    <div class="roles-container">
-      <p>Project Lead: Ethan Jacob Morgan</p>
-      <p>HTML Builder: Melissa D. Marcaida</p>
-      <p>CSS Stylist: Jomary Andrew Castor</p>
-      <p>Layout Engineer: Miguel Bapilar</p>
-      <p>Content & QA: Joseph Betito</p>
-    </div>
-  </section>
-
   <main>
     <section id="hero">
-      <h2>SMTH WITTY</h2>
-      <p></p>
+      <div class="hero-text">
+        <h2>Aerial capability. <br> Made more accessible.</h2>
+        <p>HALO AERIAL develops practical unmanned aircraft
+            <br> concepts for observation, inspection, mapping and
+            <br> training.
+        </p>
+        <a href="#lineup" class="lineup-btn">VIEW THE LINEUP &#8599;</a>
+
+      </div>
+
+      <div id="hero-img">
+        <img src="src/images/scout-s0-drone.png" alt="Scout S0 Drone"> 
+      </div>
     </section>
 
     <section id="about">
-      <h2>About</h2>
-      <p>Write 2-3 sentences here.</p>
+
+      <section class="feature-strip">
+        <div class="feature-item">
+          <span class="feature-num">01</span>
+          <span class="feature-title">PRACTICAL DESIGN</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">02</span>
+          <span class="feature-title">SERVICEABLE SYSTEMS</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">03</span>
+          <span class="feature-title">PILOT-FOCUSED</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">04</span>
+          <span class="feature-title">RESPONSIBLE USE</span>
+        </div>
+      </section>
+
+      <section class="about-content">
+        <div class="about-text">
+          <p>ABOUT HALO AERIAL</p>
+          <h2>Technology with a <br> practical purpose.</h2>
+          <p>HALO AERIAL is a <strong>fictional aerospace</strong> brand focused on
+            accessible and serviceable unmanned aircraft. Its concepts are
+            presented for practical civilian applications, including aerial
+            observation, infrastructure inspection, mapping and operator
+            training. <br> <br>
+
+            The brand's visual identity combines deep navy, signal orange
+            and cool off-white. Each product concept is presented with a
+            clear role, a straightforward design language and an emphasis
+            on <em>responsible operation</em>.
+          </p>
+        </div>
+
+        <div>
+          <img src="src/images/scout-s0-2-drone.png" alt="Scout S0 Drone" class="about-drone-img">
+        </div>
+      </section>
+
     </section>
 
     <section id="gallery">
-      <div class="card">
-        <img src="images/photo1.jpg" alt="Describe the photo">
-        <h3>Item 1</h3>
-        <p>Short description.</p>
+      <p id="lineup">THE PRODUCT LINEUP</p>
+      <h2>Explore the HALO fleet.</h2>
+      <p>Three platforms. Three distinct roles.</p>
+
+      <div class="card-container">
+        <div class="card">
+          <img src="src/images/scout-s0-3-drone.png" alt="Scout S4 Drone">
+          <h3>Scout S4</h3>
+          <i>Rapid-Deploy Reconnaissance Quadcopter</i>
+            <ul>
+              <li>A compact aerial observation platform for quick field visibility.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+          <img src="src/images/ranger-r3-drone.png" alt="Ranger R3 Drone">
+          <h3>Ranger R3</h3>
+          <i>Long-Endurance Fixed-Wing Patrol Drone</i>
+          <ul>
+            <li>A fixed-wing concept for broader-area observation and mapping.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <img src="src/images/nightwatch-n1-drone.png" alt="Nightwatch N1 Drone">
+          <h3>Nightwatch N1</h3>
+          <i>Nighttime Thermal Reconnaissance Drone</i>
+          <ul>
+            <li>A thermal-imaging concept for low-light observation and search support.</li>
+          </ul>
+        </div>
       </div>
-      <!-- Add at least 2 more cards -->
     </section>
 
-    <section id="schedule">
-      <h2>Schedule</h2>
+    <section id="price-list">
+      <h2>A quick fleet overview.</h2>
       <table>
-        <tr><th>Item</th><th>Details</th></tr>
-        <tr><td>...</td><td>...</td></tr>
+        <tr><th>MODEL</th><th>PRICE</th><th>PLATFORM</th><th>PRIMARY ROLE</th></tr>
+
+        <tr><td>SCOUT S4</td><td>$10,000</td><td>Reconnaissance quadcopter</td><td>Rapid aerial observation</td></tr>
+        <tr><td>RANGER R3</td><td>$15,000</td><td>Fixed-wing patrol drone</td><td>Wide-area observation and mapping</td></tr>
+        <tr><td>NIGHTWATCH N1</td><td>$20,000</td><td>Thermal reconnaissance drone</td><td>Low-light observation and search support</td></tr>
       </table>
+
+      <p>Product names and categories follow the supplied DroneAssets reference.</p>
     </section>
   </main>
 
   <footer id="contact">
-    <p>Contact: your email or page</p>
-    <p><small>&copy; 2026 Your Group Name. Photos: (credit your image sources)</small></p>
+    <div class="footer-text">
+      <div>
+        <p>HALO</p>
+        <p>AERIAL</p>
+        <p>Practical flight. Clear purpose. Responsible use.</p>
+      </div>
+      <div>
+        <p>EXPLORE</p>
+        <p>
+          <a href="#about">About</a> &middot;
+          <a href="#gallery">Drones</a> &middot;
+          <a href="#price-list">Product details</a>
+        </p>
+
+        <p>EXTERNAL RESOURCE</p>
+        <a href="https://caap.gov.ph/" target="_blank" rel="noopener noreferrer">
+          CAAP Official Website &#8599;
+        </a>
+
+        <p>CONTACT</p>
+        <p>halo@armory.com &middot; Concept Website</p>
+      </div>
+    </div>
+
+    <hr>
+
+    <div class="contact-info">
+      <div class="footer-bottom">
+        <p>Group 5 | Baterbonakids</p>
+        <p>Theme: Military Expo</p>
+        <small>&copy; Group Baterbornakids.</small>
+      </div>
+
+      <ul>
+        <li>Project Lead: Morgan Ethan Jacob R.</li>
+        <li>HTML Builder: Marcaida, Melissa D.</li>
+        <li>CSS Stylist: Castor, Jomary Andrew M.</li>
+        <li>Layout Engineer: Bapilar, Miguel C.</li>
+        <li>Content & QA: Betito Joseph Carlo B.</li>
+      </ul>
+    </div>
   </footer>
 </body>
 </html>
