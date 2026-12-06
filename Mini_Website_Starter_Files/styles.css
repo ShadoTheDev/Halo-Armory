@@ -115,7 +115,7 @@ nav a:hover {
 /* ABOUT STYLES */
 #about {
   padding: 3.5rem 4rem;
-  background-color: #f4f7fa;
+  background: linear-gradient(135deg, #dbeafe, #ffffff); /*Changed to two-color blue-to-white blend */*/
   color: #1e293b;
   display: flex;
   justify-content: space-between;
@@ -190,21 +190,118 @@ nav a:hover {
 }
 
 /* GALLERY STYLES */
+/* Gemini helped with this part: matched #about blue-to-white gradient */
 #gallery {
-  padding: 2rem;
-  background-color: rgb(169, 136, 136);
+  padding: 4rem;
+  background: linear-gradient(135deg, #dbeafe 0%, #eff6ff 52%, #ffffff 100%);
+  color: #0b1f3a;
+}
+
+.gallery-header {
+  max-width: 42rem;
+  margin-bottom: 2.5rem;
+}
+
+/* Gemini helped with this part: styled the "eyebrow" text above the gallery header */
+.gallery-eyebrow {
+  margin: 0 0 0.5rem;
+  color: #ea580c;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.gallery-header h2 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.gallery-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.95rem;
 }
 
 .card-container {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
+  gap: 1.75rem;
 }
 
 .card {
-  padding: 1rem;
-  border-radius: 0.5rem;
-  background-color: #fff;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 13.5rem;
+  object-fit: cover;
+  border-radius: 0.65rem;
+  margin-bottom: 1.15rem;
+  display: block;
+}
+
+.card-tag {
+  margin: 0 0 0.45rem;
+  color: #ea580c;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.card h3 {
+  margin: 0 0 0.35rem;
+  color: #0b1f3a;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.card-role {
+  margin: 0 0 0.5rem;
+  color: #334155;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.card-desc {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+/* Gemini helped with this part: styled separate spec row in bold black */
+.card-specs {
+  display: block;
+  margin-top: 0.3rem;
+}
+
+.card-specs strong {
+  color: #000000;
+}
+
+@media (max-width: 900px) {
+  #gallery {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+
+  .card img {
+    height: 13.5rem;
+  }
 }
 
 /* PRICE LIST (TABLE) STYLES */
