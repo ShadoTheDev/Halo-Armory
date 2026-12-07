@@ -1,5 +1,7 @@
 # HALO Aerial — Military Expo Showcase Website
 
+DISCLAIMER! This README FILE WAS AI GENERATED TO COMPLETE A PROFESSIONAL README LOOK. 
+
 A static, responsive showcase website for **HALO Aerial**, presenting its lineup of military and tactical unmanned aerial vehicles (UAVs), operational capabilities, and fleet procurement pricing.
 
 * **Repository:** [https://github.com/ShadoTheDev/Halo-Armory](https://github.com/ShadoTheDev/Halo-Armory)
