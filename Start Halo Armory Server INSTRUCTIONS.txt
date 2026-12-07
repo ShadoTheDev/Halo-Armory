@@ -1,0 +1,8 @@
+This is a shortcut to run a local server for mobile access so I don't have to keep asking copilot to run a local server whenever
+I need to check mobile layout while testing. - Ethan
+
+To use this, you have to be on the same Network as your phone
+run the bat and copy the address to your phone. Ex: http://192.168.254.100:8000/
+you should be able to view the website in mobile layout afterwards.
+
+DISCLAIMER: Made by Copilot.
