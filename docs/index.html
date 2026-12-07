@@ -1,162 +1,276 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="src/images/favicon.png" type="image/png">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="src/images/favicon.png" type="image/png" />
 
-  <title>HALO</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
+    <title>HALO</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
 
-<body>
-  <header>
-    <div class="logo-container">
-      <img src="src/images/halo-armory-logo.jpg" alt="HALO Logo" class="logo">
-      <h1 class="logo-name">HALO</h1>
-    </div>
-
-    <nav>
-      <a href="#about">About</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#schedule">Schedule</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-<!--Removed the two manual <br> tags inside the paragraph so the text wraps naturally 
-instead of breaking awkwardly after "unmanned aircraft". -->
-
-  <main>
-    <section id="hero">
-      <div class="hero-text">
-        <h2>Aerial capability. <br> Made more accessible.</h2>
-        <p>HALO AERIAL develops practical unmanned aircraft concepts for observation, inspection, mapping and training. </p>
+  <body>
+    <header>
+      <div class="logo-container">
+        <img
+          src="src/images/halo-armory-logo.jpg"
+          alt="HALO Logo"
+          class="logo"
+        />
+        <h1 class="logo-name">HALO</h1>
       </div>
 
-      <div id="hero-img">
-        <img src="src/images/scout1.png" alt="HALO Armory Hero Image">
+      <nav>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#price-list">Price List</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <div class="hero-text">
+          <h2>
+            Aerial capability. <br />
+            Made more accessible.
+          </h2>
+          <p>
+            HALO AERIAL develops practical unmanned aircraft concepts for
+            <em>observation, inspection, mapping and training.</em>
+          </p>
+        </div>
+
+        <div id="hero-img">
+          <img src="src/images/scout1.png" alt="HALO Armory Hero Image" />
+        </div>
+      </section>
+
+      <section class="feature-strip">
+        <div class="feature-item">
+          <span class="feature-num">01</span>
+          <span class="feature-title">PRACTICAL DESIGN</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">02</span>
+          <span class="feature-title">SERVICEABLE SYSTEMS</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">03</span>
+          <span class="feature-title">PILOT-FOCUSED</span>
+        </div>
+        <div class="feature-item">
+          <span class="feature-num">04</span>
+          <span class="feature-title">RESPONSIBLE USE</span>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="about-img">
+          <h2>WHO WE ARE</h2>
+          <p>
+            HALO AERIAL is a defense technology company focused on the
+            development of unmanned aerial systems for military and security
+            operations. We build platforms designed to operate in demanding
+            environments where visibility, speed, mobility, and reliable
+            information matter.
+          </p>
+          <p>
+            Our work is centered on one objective: delivering practical aerial
+            capabilities that support modern warfare operational requirements.
+            <i>We do not build technology for appearances. We build systems
+            intended to perform specific tasks in the field.</i>
+          </p>
+
+          <h2>WHAT WE DO</h2>
+          <p>
+            We develop and supply unmanned aerial platforms for reconnaissance,
+            surveillance, communications, mapping, and for heavy assault
+            operations. Our systems give operators access to aerial
+            perspectives, help monitor changing environments, support mission
+            coordination, and provide aerial fire support where ground access is
+            limited. Every platform serves a defined operational purpose.
+            Performance, reliability, and deployment requirements guide our
+            engineering decisions.
+          </p>
+
+          <h2>DEFENSE AND COMBAT APPLICATIONS</h2>
+          <p>
+            Modern military operations demand accurate information, cheap but
+            reliable aerial combat support and dependable equipment. HALO AERIAL
+            develops systems intended to support those demands. Our platforms
+            contribute to:
+          </p>
+          <ul>
+            <li>
+              <strong>Reconnaissance:</strong> Gathering aerial information to
+              improve situational awareness.
+            </li>
+            <li>
+              <strong>Surveillance:</strong> Monitoring areas (and its people)
+              and observing changes over time. Discerning the opposition targets
+              from other civilians.
+            </li>
+            <li>
+              <strong>Cheap but reliable aerial combat support:</strong> Mass
+              manufacturing of cheap but very effective FPV drones that can
+              locate and eradicate its targets within a matter of seconds.
+              Performance and field tested in both the Russia-Ukraine war and
+              the current US-Iran war.
+            </li>
+          </ul>
+        </div>
+
+        <img
+          src="src/images/scout3.png"
+          alt="Scout UAV Platform"
+          class="about-drone-img"
+        />
+      </section>
+
+      <section id="gallery">
+        <div class="gallery-header">
+          <p class="gallery-eyebrow">THE PRODUCT LINEUP</p>
+          <h2>Explore the HALO fleet.</h2>
+          <p>Three platforms. Three distinct roles.</p>
+        </div>
+
+        <div class="card-container">
+          <div class="card">
+            <img src="src/images/scout1.png" alt="SCOUT S0 Drone" />
+            <p class="card-tag">01 / OBSERVE</p>
+            <h3>SCOUT S0</h3>
+            <p class="card-role">Rapid-Deploy Reconnaissance Quadcopter</p>
+            <p class="card-desc">
+              Compact folding quadcopter launched from a backpack for rapid
+              squad and rescue scouting around structures, treelines, and
+              junctions.
+              <span class="card-specs"
+                ><strong
+                  >35 min&nbsp;endurance · 8 km&nbsp;range · 1.2&nbsp;kg</strong
+                ></span
+              >
+            </p>
+          </div>
+
+          <div class="card">
+            <img src="src/images/ranger1.png" alt="RANGER R3 Drone" />
+            <p class="card-tag">02 / PATROL</p>
+            <h3>RANGER R3</h3>
+            <p class="card-role">Long-Endurance Fixed-Wing Patrol Drone</p>
+            <p class="card-desc">
+              Fixed-wing patrol aircraft built for wide-area route surveillance,
+              border/coastal monitoring, and mapping without a runway.
+              <span class="card-specs"
+                ><strong
+                  >4 hr&nbsp;endurance · 80 km&nbsp;range · 6.5&nbsp;kg</strong
+                ></span
+              >
+            </p>
+          </div>
+
+          <div class="card">
+            <img src="src/images/nightwatch1.png" alt="NIGHTW4TCH N4 Drone" />
+            <p class="card-tag">03 / NIGHT OPS</p>
+            <h3>NIGHTW4TCH N4</h3>
+            <p class="card-role">Nighttime Thermal Reconnaissance Drone</p>
+            <p class="card-desc">
+              Low-visibility thermal and low-light quadcopter designed to spot
+              heat signatures through darkness, smoke, and fog.
+              <span class="card-specs"
+                ><strong
+                  >90 min&nbsp;endurance · 25 km&nbsp;range ·
+                  3.8&nbsp;kg</strong
+                ></span
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="price-list">
+        <h2>A quick fleet overview.</h2>
+        <table>
+          <tr>
+            <th>MODEL</th>
+            <th>PRICE</th>
+            <th>PLATFORM</th>
+            <th>PRIMARY ROLE</th>
+          </tr>
+
+          <tr>
+            <td>SCOUT S4</td>
+            <td>$10,000</td>
+            <td>Reconnaissance quadcopter</td>
+            <td>Rapid aerial observation</td>
+          </tr>
+          <tr>
+            <td>RANGER R3</td>
+            <td>$15,000</td>
+            <td>Fixed-wing patrol drone</td>
+            <td>Wide-area observation and mapping</td>
+          </tr>
+          <tr>
+            <td>NIGHTWATCH N1</td>
+            <td>$20,000</td>
+            <td>Thermal reconnaissance drone</td>
+            <td>Low-light observation and search support</td>
+          </tr>
+        </table>
+
+        <p>
+          Product names and categories follow the supplied DroneAssets
+          reference.
+        </p>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="footer-text">
+        <div>
+          <p>HALO</p>
+          <p>AERIAL</p>
+          <p>Practical flight. Clear purpose. Responsible use.</p>
+        </div>
+        <div>
+          <p>EXPLORE</p>
+          <p>
+            <a href="#about">About</a> &middot;
+            <a href="#gallery">Drones</a> &middot;
+            <a href="#price-list">Product details</a>
+          </p>
+
+          <p>EXTERNAL RESOURCE</p>
+          <a
+            href="https://caap.gov.ph/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            CAAP Official Website &#8599;
+          </a>
+
+          <p>CONTACT</p>
+          <p>halo@armory.com &middot; Concept Website</p>
+        </div>
       </div>
-    </section>
 
-    <section id="about">
-      <div class="about-img">
-        <h2>WHO WE ARE</h2>
-        <p>HALO AERIAL is a defense technology company focused on the development of unmanned aerial systems for military and security operations. We build platforms designed to operate in demanding environments where visibility, speed, mobility, and reliable information matter.</p>
-        <p>Our work is centered on one objective: delivering practical aerial capabilities that support modern warfare operational requirements. We do not build technology for appearances. We build systems intended to perform specific tasks in the field.</p>
+      <hr />
 
-        <h2>WHAT WE DO</h2>
-        <p>We develop and supply unmanned aerial platforms for reconnaissance, surveillance, communications, mapping, and for heavy assault operations. Our systems give operators access to aerial perspectives, help monitor changing environments, support mission coordination, and provide aerial fire support where ground access is limited. Every platform serves a defined operational purpose. Performance, reliability, and deployment requirements guide our engineering decisions.</p>
+      <div class="contact-info">
+        <div class="footer-bottom">
+          <p>Group 5 | Baterbonakids</p>
+          <p>Theme: Military Expo</p>
+          <small>&copy; Group Baterbornakids.</small>
+        </div>
 
-        <h2>DEFENSE AND COMBAT APPLICATIONS</h2>
-        <p>Modern military operations demand accurate information, cheap but reliable aerial combat support and dependable equipment. HALO AERIAL develops systems intended to support those demands. Our platforms contribute to:</p>
         <ul>
-          <li><strong>Reconnaissance:</strong> Gathering aerial information to improve situational awareness.</li>
-          <li><strong>Surveillance:</strong> Monitoring areas (and its people) and observing changes over time. Discerning the opposition targets from other civilians.</li>
-          <li><strong>Cheap but reliable aerial combat support:</strong> Mass manufacturing of cheap but very effective FPV drones that can locate and eradicate its targets within a matter of seconds. Performance and field tested in both the Russia-Ukraine war and the current US-Iran war.</li>
+          <li>Project Lead: Morgan Ethan Jacob R.</li>
+          <li>HTML Builder: Marcaida, Melissa D.</li>
+          <li>CSS Stylist: Castor, Jomary Andrew M.</li>
+          <li>Layout Engineer: Bapilar, Miguel C.</li>
+          <li>Content & QA: Betito Joseph Carlo B.</li>
         </ul>
       </div>
-
-      <img src="src/images/scout3.png" alt="Scout UAV Platform" class="about-drone-img">
-    </section>>
-
-    <section id="gallery">
-  <!-- Gemini helped with this part: added gallery header wrapper and eyebrow label -->
-  <div class="gallery-header">
-    <p class="gallery-eyebrow">THE PRODUCT LINEUP</p>
-    <h2>Explore the HALO fleet.</h2>
-    <p>Three platforms. Three distinct roles.</p>
-  </div>
-
-  <div class="card-container">
-    <div class="card">
-      <img src="src/images/scout1.png" alt="SCOUT S0 Drone">
-      <p class="card-tag">01 / OBSERVE</p>
-      <h3>SCOUT S0</h3>
-      <p class="card-role">Rapid-Deploy Reconnaissance Quadcopter</p>
-      <!-- Gemini helped with this part: placed specs on a separate line and kept endurance paired -->
-      <p class="card-desc">
-        Compact folding quadcopter launched from a backpack for rapid squad and rescue scouting around structures, treelines, and junctions.
-        <span class="card-specs"><strong>35 min&nbsp;endurance · 8 km&nbsp;range · 1.2&nbsp;kg</strong></span>
-      </p>
-    </div>
-
-    <div class="card">
-      <img src="src/images/ranger1.png" alt="RANGER R3 Drone">
-      <p class="card-tag">02 / PATROL</p>
-      <h3>RANGER R3</h3>
-      <p class="card-role">Long-Endurance Fixed-Wing Patrol Drone</p>
-      <p class="card-desc">
-        Fixed-wing patrol aircraft built for wide-area route surveillance, border/coastal monitoring, and mapping without a runway.
-        <span class="card-specs"><strong>4 hr&nbsp;endurance · 80 km&nbsp;range · 6.5&nbsp;kg</strong></span>
-      </p>
-    </div>
-
-    <div class="card">
-      <img src="src/images/nightwatch1.png" alt="NIGHTW4TCH N4 Drone">
-      <p class="card-tag">03 / NIGHT OPS</p>
-      <h3>NIGHTW4TCH N4</h3>
-      <p class="card-role">Nighttime Thermal Reconnaissance Drone</p>
-      <p class="card-desc">
-        Low-visibility thermal and low-light quadcopter designed to spot heat signatures through darkness, smoke, and fog.
-        <span class="card-specs"><strong>90 min&nbsp;endurance · 25 km&nbsp;range · 3.8&nbsp;kg</strong></span>
-      </p>
-    </div>
-  </div>
-</section>
-
-    <section id="price-list">
-      <h2>A quick fleet overview.</h2>
-      <table>
-        <tr><th>MODEL</th><th>PRICE</th><th>PLATFORM</th><th>PRIMARY ROLE</th></tr>
-
-        <tr><td>SCOUT S4</td><td>$10,000</td><td>Reconnaissance quadcopter</td><td>Rapid aerial observation</td></tr>
-        <tr><td>RANGER R3</td><td>$15,000</td><td>Fixed-wing patrol drone</td><td>Wide-area observation and mapping</td></tr>
-        <tr><td>NIGHTWATCH N1</td><td>$20,000</td><td>Thermal reconnaissance drone</td><td>Low-light observation and search support</td></tr>
-      </table>
-
-      <p>Product names and categories follow the supplied DroneAssets reference.</p>
-    </section>
-  </main>
-
-
-  <!-- !WHERE AM IG GONNA PUT THIS? is it okay to put this in the footer? 
-    Group # 5:
-    Section: DIT 2-2
-    Theme: Military Expo
-    Members and roles:
-      - Project Lead: Morgan Ethan Jacob R.
-      - HTML Builder: Marcaida, Melissa D.
-      - CSS Stylist: Castor, Jomary Andrew M.
-      - Layout Engineer: Bapilar, Miguel C.
-      - Content & QA: Betito Joseph Carlo B.
-  -->
-  <footer id="contact">
-  <div class="footer-brand">
-    <h2>HALO</h2>
-    <p class="footer-subbrand">AERIAL</p>
-    <p class="footer-tagline">Practical flight. Clear purpose. Responsible use.</p>
-  </div>
-
-  <div class="footer-links">
-    <p class="footer-heading">EXPLORE</p>
-    <p class="footer-info">About &middot; Drones &middot; Product details</p>
-    <p class="footer-heading">CONTACT</p>
-    <p class="footer-info">halo@armory.com &middot; Concept Website</p>
-  </div>
-
-  <div class="footer-credits-col">
-    <p class="footer-group-title">Group 5 | Baterbonakids</p>
-    <p class="footer-theme">Theme: Military Expo</p>
-    <ul class="footer-members">
-      <li>Project Lead: Morgan Ethan Jacob R.</li>
-      <li>HTML Builder: Marcaida, Melissa D.</li>
-      <li>CSS Stylist: Castor, Jomary Andrew M.</li>
-      <li>Layout Engineer: Bapilar, Miguel C.</li>
-      <li>Content &amp; QA: Betito Joseph Carlo B.</li>
-    </ul>
-    <p class="footer-credit">&copy; Group Baterbonakids.</p>
-  </div>
-</footer>
-</body>
+    </footer>
+  </body>
 </html>
