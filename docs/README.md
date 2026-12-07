@@ -1,5 +1,7 @@
 # HALO Aerial — Military Expo Showcase Website
 
+SITE: https://shadothedev.github.io/Halo-Armory/
+
 DISCLAIMER! This README FILE WAS Mostly AI GENERATED TO COMPLETE A PROFESSIONAL README LOOK.
 
 Here you can find our Documentation which includes Our Task Completion Tracker, Checklist for specifications and such.
