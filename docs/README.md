@@ -1,6 +1,20 @@
 # HALO Aerial — Military Expo Showcase Website
+# ❗Important Notice — A Letter of Hope
 
-SITE: https://shadothedev.github.io/Halo-Armory/
+---
+
+### Dear Sir,
+
+If you're reading this, we kindly ask that you **please refrain from opening or using the ZIP file as a reference for checking our project.** We accidentally included outdated files in the folder, which means the ZIP contains an older version of our code.
+
+We sincerely hope for your kind understanding and consideration.
+
+<br>
+
+**With sincere hope,**
+
+### Group Baterbornakids^^
+---
 
 DISCLAIMER! This README FILE WAS Mostly AI GENERATED TO COMPLETE A PROFESSIONAL README LOOK.
 
