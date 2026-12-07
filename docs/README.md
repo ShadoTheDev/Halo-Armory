@@ -1,6 +1,8 @@
 # HALO Aerial — Military Expo Showcase Website
 
-DISCLAIMER! This README FILE WAS AI GENERATED TO COMPLETE A PROFESSIONAL README LOOK. 
+DISCLAIMER! This README FILE WAS Mostly AI GENERATED TO COMPLETE A PROFESSIONAL README LOOK.
+
+Here you can find our Documentation which includes Our Task Completion Tracker, Checklist for specifications and such.
 
 A static, responsive showcase website for **HALO Aerial**, presenting its lineup of military and tactical unmanned aerial vehicles (UAVs), operational capabilities, and fleet procurement pricing.
 
