@@ -4,19 +4,20 @@ DISCLAIMER! This README FILE WAS AI GENERATED TO COMPLETE A PROFESSIONAL README 
 
 A static, responsive showcase website for **HALO Aerial**, presenting its lineup of military and tactical unmanned aerial vehicles (UAVs), operational capabilities, and fleet procurement pricing.
 
-* **Repository:** [https://github.com/ShadoTheDev/Halo-Armory](https://github.com/ShadoTheDev/Halo-Armory)
-* **Academic Context:** IPT (Integrative Programming & Technologies) — Group 5, Section DIT 2-2 (PUP ITECH)
+- **Repository:** [https://github.com/ShadoTheDev/Halo-Armory](https://github.com/ShadoTheDev/Halo-Armory)
+- **Academic Context:** IPT (Integrative Programming & Technologies) — Group 5, Section DIT 2-2 (PUP ITECH)
 
 ---
 
 ## Table of Contents
 1. [Project Overview](#project-overview)
-2. [Featured Drone Lineup](#featured-drone-lineup)
-3. [Project Structure](#project-structure)
-4. [Technical Implementation & Design](#technical-implementation--design)
-5. [Team & Task Breakdown](#team--task-breakdown)
-6. [AI Assistance & Attribution](#ai-assistance--attribution)
-7. [Local Setup & Usage](#local-setup--usage)
+2. [Project Resources & Links](#project-resources--links)
+3. [Featured Drone Lineup](#featured-drone-lineup)
+4. [Project Structure](#project-structure)
+5. [Technical Implementation & Design](#technical-implementation--design)
+6. [Team & Task Breakdown](#team--task-breakdown)
+7. [AI Assistance & Attribution](#ai-assistance--attribution)
+8. [Local Setup & Usage](#local-setup--usage)
 
 ---
 
@@ -25,13 +26,22 @@ A static, responsive showcase website for **HALO Aerial**, presenting its lineup
 **HALO – Military Expo** is a single-page web application built with semantic HTML5 and external CSS3 (with zero inline styles). It is designed for defense expo visitors, procurement officers, and tactical operators to explore HALO Aerial's UAV platforms, compare specifications, and review fleet pricing.
 
 ### Key Page Sections
-* **Header & Navigation (`<header>`, `<nav>`):** Brand identity (`HALO` logo) with smooth anchor navigation (`#about`, `#gallery`, `#price-list`, `#contact`) and an external reference link to the Civil Aviation Authority of the Philippines (CAAP) opening in a new tab.
-* **Hero Banner (`#hero`):** Full-width visual introduction highlighting HALO Aerial's tactical defense focus.
-* **About / Overview (`#about`):** Company mission, core operational advantages, and strategic overview.
-* **Drone Gallery (`#gallery`):** Responsive 3-column CSS Grid showcasing individual drone cards (`SCOUT S0`, `RANGER R3`, `NIGHTWATCH N4`, and `PATRIOT V1`).
-* **Fleet Price List (`#price-list`):** Structured HTML table (`<table>` with `<th>` headers) detailing **Model**, **Price**, **Platform**, and **Primary Role**.
-* **Footer & Contact (`#contact`, `<footer>`):** Expo contact details and Group 5 development credits.
+- **Header & Navigation (`<header>`, `<nav>`):** Brand identity (`HALO` logo) with smooth anchor navigation (`#about`, `#gallery`, `#price-list`, `#contact`) and an external reference link to the Civil Aviation Authority of the Philippines (CAAP) opening in a new tab.
+- **Hero Banner (`#hero`):** Full-width visual introduction highlighting HALO Aerial's tactical defense focus.
+- **About / Overview (`#about`):** Company mission, core operational advantages, and strategic overview.
+- **Drone Gallery (`#gallery`):** Responsive 3-column CSS Grid showcasing individual drone cards (`SCOUT S0`, `RANGER R3`, `NIGHTWATCH N4`, and `PATRIOT V1`).
+- **Fleet Price List (`#price-list`):** Structured HTML table (`<table>` with `<th>` headers) detailing **Model**, **Price**, **Platform**, and **Primary Role**.
+- **Footer & Contact (`#contact`, `<footer>`):** Expo contact details and Group 5 development credits.
 
+---
+
+## Project Resources & Links
+
+- **GitHub Repository:** [Halo-Armory](https://github.com/ShadoTheDev/Halo-Armory) THIS IS OUR GITHUB REPOSITORY
+- **Task & Branch Tracker (Google Sheets):** [Task Tracker](https://docs.google.com/spreadsheets/d/1IMGgfI2_hV3Vcad7G8Bsspspn8brFiKLfuJPZgc0kCo/edit?gid=1981269375#gid=1981269375) THIS IS OUR CONTRIBUTIONS ORGANIZED BY WHEN WE COMPLETED ROLE TASKS
+- **Drone Assets & Specifications (Google Docs):** [Drone Assets](https://docs.google.com/document/d/15lTZZ514a37PBrhg0QHsxneGApPPgE52EVUECvPZ4cA/edit?tab=t.vzs3s96dtlhi) ASSETS USED IN THE PAGE
+- **Reference Pointers (Google Docs):** [Reference Pointers](https://docs.google.com/document/d/1lTs-b9QGOKFY2qrBBnWa7OfxekDcQHGL75acd5dRK6M/edit?usp=sharing) REFERENCE FOR PAGE LAYOUT AND DESIGN BY OUR LAYOUT ENGINEER
+- **HTML & CSS Requirements Checklist (Google Docs):** [HTML_CSS_Checklist](https://docs.google.com/document/d/1tTqj-Zh6kZVTENY7_2_8eFfZjp8fjdpzzPVi5JvVJBc/edit?usp=sharing) THIS IS OUR COMPLIANCE CHECKLIST WITH THE SPECIFICATIONS GIVEN TO US BY OUR PROFESSOR.
 ---
 
 ## Featured Drone Lineup
@@ -61,21 +71,21 @@ Halo-Armory/
 ## Technical Implementation & Design
 
 ### HTML5 Architecture
-* **Document Skeleton:** Valid HTML5 boilerplate (`<!DOCTYPE html>`, `lang`, UTF-8 charset, responsive viewport meta tag, and `<title>HALO</title>`).
-* **Semantic Layout:** Structured with `<header>`, `<nav>`, `<main>`, four `<section>` blocks, and `<footer>`.
-* **Heading Hierarchy:** Strict sequential order (`<h1>` for the HALO brand logo, `<h2>` for section headers, `<h3>` for individual UAV model cards).
-* **Media & Accessibility:** All visual assets (logo, hero, about, and gallery cards) include descriptive `alt` attributes.
+- **Document Skeleton:** Valid HTML5 boilerplate (`<!DOCTYPE html>`, `lang`, UTF-8 charset, responsive viewport meta tag, and `<title>HALO</title>`).
+- **Semantic Layout:** Structured with `<header>`, `<nav>`, `<main>`, four `<section>` blocks, and `<footer>`.
+- **Heading Hierarchy:** Strict sequential order (`<h1>` for the HALO brand logo, `<h2>` for section headers, `<h3>` for individual UAV model cards).
+- **Media & Accessibility:** All visual assets (logo, hero, about, and gallery cards) include descriptive `alt` attributes.
 
 ### CSS3 Styling (`styles.css`)
-* **Color Palette:** Dark tactical theme combining Deep Navy / Slate HEX tones (`#0b1320`, `#07131f`), Signal Orange accents (`#ea580c`), crisp white typography (`#f8fafc`, `#ffffff`), and RGBA overlays (`rgba(0, 0, 0, 0.35)`).
-* **Layout Systems:**
-  * **Flexbox:** Used in `<header>` and `<nav>` for alignment and spacing.
-  * **CSS Grid:** Used in `.card-container` (`repeat(3, 1fr)`) for the drone showcase cards.
-* **Typography & Box Model:** Global `box-sizing: border-box`, `Arial` font family, `rem`-based font scaling, rounded cards (`border-radius: 1rem`), and depth shadows (`box-shadow`).
-* **Interactive States:** Smooth CSS `transition` effects on `nav a:hover` (color, background, and transform) and table row hover highlights (`#price-list tr:hover td`).
-* **Responsive Breakpoints:**
-  * `@media (max-width: 900px)` — Adjusts grid columns and spacing for tablet viewports.
-  * `@media (max-width: 600px)` — Stacks navigation links and single-column cards for mobile screens.
+- **Color Palette:** Dark tactical theme combining Deep Navy / Slate HEX tones (`#0b1320`, `#07131f`), Signal Orange accents (`#ea580c`), crisp white typography (`#f8fafc`, `#ffffff`), and RGBA overlays (`rgba(0, 0, 0, 0.35)`).
+- **Layout Systems:**
+  - **Flexbox:** Used in `<header>` and `<nav>` for alignment and spacing.
+  - **CSS Grid:** Used in `.card-container` (`repeat(3, 1fr)`) for the drone showcase cards.
+- **Typography & Box Model:** Global `box-sizing: border-box`, `Arial` font family, `rem`-based font scaling, rounded cards (`border-radius: 1rem`), and depth shadows (`box-shadow`).
+- **Interactive States:** Smooth CSS `transition` effects on `nav a:hover` (color, background, and transform) and table row hover highlights (`#price-list tr:hover td`).
+- **Responsive Breakpoints:**
+  - `@media (max-width: 900px)` — Adjusts grid columns and spacing for tablet viewports.
+  - `@media (max-width: 600px)` — Stacks navigation links and single-column cards for mobile screens.
 
 ---
 
@@ -97,12 +107,12 @@ Developed by **Group 5 (DIT 2-2)** using Git feature-branch workflows:
 
 Light AI assistance (**Google Gemini**) was used strictly in targeted scenarios, all of which are explicitly documented via inline comments within the source code:
 
-* **Fleet Price List Table Styling (`Mini_Website_Starter_Files/styles.css`):** Assisted with styling the dark-themed fleet overview table and header layout, as noted in the stylesheet comment:
+- **Fleet Price List Table Styling (`Mini_Website_Starter_Files/styles.css`):** Assisted with styling the dark-themed fleet overview table and header layout, as noted in the stylesheet comment:
   ```css
   /* PRICE LIST (TABLE) STYLES */
   /* Gemini helped with this part: styled dark fleet overview table and header */
   ```
-* **Additional Targeted Code Assistance:** Any other minor AI-assisted CSS rules or HTML adjustments are directly marked in the corresponding files with `/* Gemini helped with... */` or `<!-- Gemini helped with... -->` comments for full transparency.
+- **Additional Targeted Code Assistance:** Any other minor AI-assisted CSS rules or HTML adjustments are directly marked in the corresponding files with `/* Gemini helped with... */` or `<!-- Gemini helped with... -->` comments for full transparency.
 
 ---
 
@@ -110,11 +120,11 @@ Light AI assistance (**Google Gemini**) was used strictly in targeted scenarios,
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ShadoTheDev/Halo-Armory.git
+   git clone [https://github.com/ShadoTheDev/Halo-Armory.git](https://github.com/ShadoTheDev/Halo-Armory.git)
    ```
 2. **Navigate to the project folder:**
    ```bash
-   cd Halo-Armory/Mini_Website_Starter_Files
+   cd Halo-Armory
    ```
 3. **Open in browser:**
-   * Double-click `index.html` to open it directly in any modern web browser, or launch it via **VS Code Live Server**.
+   - Double-click `index.html` to open it directly in any modern web browser, or launch it via **VS Code Live Server**.
